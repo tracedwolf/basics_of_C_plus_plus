@@ -1,0 +1,6 @@
+﻿  Functions2_SmartIrrigationSystem.cpp
+C:\Users\twolfe4\source\repos\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem.cpp(37,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\twolfe4\source\repos\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem.cpp(43,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\twolfe4\source\repos\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem.cpp(48,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\twolfe4\source\repos\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem\Functions2_SmartIrrigationSystem.cpp(53,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  Functions2_SmartIrrigationSystem.vcxproj -> C:\Users\twolfe4\source\repos\Functions2_SmartIrrigationSystem\x64\Debug\Functions2_SmartIrrigationSystem.exe
